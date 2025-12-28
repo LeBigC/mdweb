@@ -1,0 +1,349 @@
+.divlog {
+    justify-content: center;
+    display: flex;
+    text-align: center;
+    margin-left: auto;
+}
+.log {
+    max-width: 150px;
+    max-height: 150px;
+}
+.logcontact {
+    max-width: 350px;
+    max-height: 350px;
+}
+.zap{
+    text-align: center;
+    color: white;
+    font-size: larger;
+    max-height: 100%;
+    max-width: 100%;
+}
+.menu ul {
+    list-style: none;
+    display: flex;
+    background:rgb(66, 52, 11);
+    gap: 20px;
+    padding: 10px;
+    justify-content: flex-end;
+    position: fixed;
+    z-index: 100;
+    width: 100%;
+    top: -20px; 
+    left: 0;
+}
+.menu li{
+    text-decoration: none;
+    display: inline-block;
+    padding: 20px;
+}
+.menu a{
+    text-decoration: none;
+    display: block;
+    color: rgb(221, 231, 231);
+}
+.menu a:hover{
+    color: rgba(255, 196, 0, 0.747);
+}
+.mobilemenu {
+    display: none;
+}
+.hambou {
+    display: none;
+}
+.reserver{
+    font-weight: bold;
+    background-color: green;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: solid;
+    border: 5px;
+    border-color: rgb(135, 201, 12);
+}
+.reserver:hover{
+    color: rgb(21, 34, 1);
+    background-color:rgba(255, 196, 0, 0.747);
+}
+body{
+    background-color: rgb(14, 39, 70);
+    margin-top: 100px;
+}
+.div1 {
+    word-spacing: 10px;
+    margin: 5px;
+    text-align: center;
+}
+.div1 p {
+     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    color: white;
+    font-weight: 400;
+    padding: 2%;
+}
+.img1{
+    filter: drop-shadow(5px 5px 10px black);
+    max-height: 500px;
+    max-width: 100%;
+    /*position: relative;
+    left: -100%;
+    animation: slide-in 1s forwards;*/
+}
+.img1:hover{
+    transform: scale(1.1);
+}
+.div3 {
+    margin-top: 20px;
+}
+h1{
+    text-align: center;
+    color:white;
+    font-size: 40px;
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+#md{
+    color: rgba(255, 196, 0, 0.747);
+    font-weight: bold;
+}
+h2{
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: center;
+    color:rgb(87, 172, 87);
+    margin-top: 15%;
+}
+.mid{
+    margin: 10%;
+}
+.mid .rdv {
+    font-weight: bold;
+    font-size: 100%;
+    float: right;
+    background-color: green;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: solid;
+    border: 5px;
+    border-color: rgb(135, 201, 12);
+}
+.mid .rdv:hover{
+    color: rgb(21, 34, 1);
+    background-color:rgba(255, 196, 0, 0.747);
+}
+.sev{
+    margin: 10px;
+    color: white;
+    font-size: larger;
+
+}
+footer{
+    display: flex;
+    margin-top: 5%;
+    left: 0;
+    right: 0;
+    padding: 3%;
+    background-color: rgb(18, 18, 29);
+    font-size: medium;
+    font-family: Arial, Helvetica, sans-serif;
+    bottom: 10px;
+    text-align: center;
+    font-size: larger;
+    width: auto;
+    max-height: 200px;
+    justify-content: center;
+}
+.div2 {
+  text-align: center;
+}
+.img4 {
+    box-shadow: 0 5px 5px green;
+    filter: drop-shadow(5px 5px 10px black);
+    border-radius: 5px;
+    transition: 1s;
+    padding: 5px;
+    max-height: 500px;
+    max-width: 100%;
+    object-fit: cover;
+}
+.img5 {
+    box-shadow: 0 5px 5px  rgb(230, 173, 5);
+    filter: drop-shadow(5px 5px 10px black);
+    border-radius: 5px;
+    transition: 1s;
+    padding: 5px;
+    max-height: 500px;
+    max-width: 100%;
+    object-fit: cover;
+}
+.pack {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-direction: row;
+    margin-bottom: 3%;
+
+}
+.packx {
+    margin-bottom: 3%;
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    flex-direction: row;
+}
+.prod {
+    display: flex;
+    flex-direction: row-reverse;
+    padding: 5px;
+    max-height: 100%;
+    max-width: 100%;
+}
+.descrip{
+    text-align: center;
+    color: white;
+    padding: 5%;
+    max-height: 100%;
+    max-width: 100%;
+}
+.descrip p {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    font-weight: 400;
+    
+}
+.prodx {
+    display: flex;
+    flex-direction: row;
+    padding: 5px;
+    max-height: 100%;
+    max-width: 100%;
+}
+.divresa {
+    margin-top:5%;
+    padding: auto;
+    text-align: center;
+}
+#resa {
+    font-weight: bold;
+    font-size: 100%;
+    background-color: green;
+    color: aliceblue;
+    padding: 10px;
+    border-radius: 10px;
+    border-style: solid;
+    border: 5px;
+    border-color: green;
+}
+#resa:hover {
+    color: rgb(21, 34, 1);
+    background-color:rgba(255, 196, 0, 0.747);
+}
+h3{
+    color: rgba(255, 196, 0, 0.747);
+}
+.lass {
+    margin: auto;
+}
+.lass p {
+    color: white;
+}
+@media(max-width: 767px) {
+.div2{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.div1 p{
+    font-size: 20px;
+    font-weight: 50px;
+}
+.pack{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 1%;
+}
+.packx{
+    gap: 20px;
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    margin: 1%;
+}
+h1 {
+    margin: 1%;
+    font-size: 120%;
+}
+.mid{
+    padding: auto;
+    margin: auto;
+}
+footer{
+    display: flex;
+    padding: 2%;
+    gap: 5px;
+    background-color: rgb(18, 18, 29);
+    font-size: small;
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    width: auto;
+    max-height: 100px;
+    justify-content: center;
+}
+.log {
+    max-width: 100px;
+    max-height: 100px;
+}
+.menu ul {
+    display: none;
+}
+.mobilemenu li{
+    text-align: start;
+    text-decoration: none;
+    padding: 20px;
+    margin-top: 30px;
+}
+.mobilemenu a{
+    text-decoration: none;
+    display: block;
+    color: rgb(189, 208, 214);
+    font-size: medium;
+    font-weight: 400;
+}
+.hambou {
+    cursor: pointer;
+    display: flex;
+    font-size: 50px;
+    color: white;
+    position: fixed;
+    margin-right: auto;
+    padding-left: 15px;
+    z-index: 100;
+    width: 100%;
+    top: 0;
+    left: 0;
+    border-radius: 10px;
+    border: 10px;
+    background-color: rgb(21, 21, 49);
+    justify-content: flex-start;
+}
+.mobilemenu.active {
+    list-style: none;
+    display: block;
+    position: fixed;
+    border: 10px;
+    border-radius: 5px;
+    background-color:rgb(21, 21, 49);
+    color: white;
+    z-index: 70;
+    left: 0;
+    width: -60%;
+    height: 500px;
+    justify-content: end;
+    gap: 50px; 
+    top: -10px;
+}
+}
+#bodygal {
+    background-color: rgb(38, 34, 65);
+}
